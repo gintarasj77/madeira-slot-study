@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-07T08:55:23.789Z",
+  "generatedAt": "2026-12-07T09:54:03.675Z",
   "firstObservationAt": "2026-10-21T06:58:31.403Z",
-  "lastObservationAt": "2026-12-07T08:52:06.095Z",
-  "scans": 1127,
-  "observationCount": 15430341,
-  "preEntryObservations": 15191850,
-  "afterEntryObservations": 238491,
+  "lastObservationAt": "2026-12-07T09:52:01.548Z",
+  "scans": 1128,
+  "observationCount": 15442461,
+  "preEntryObservations": 15203880,
+  "afterEntryObservations": 238581,
   "invalidTimeObservations": 0,
   "missingScanIntervals": [
     {
@@ -148,20 +148,20 @@
   ],
   "island": "Madeira",
   "archive": {
-    "scans": 1127,
-    "slots": 15432735,
-    "bytes": 35103750
+    "scans": 1128,
+    "slots": 15444855,
+    "bytes": 35131692
   },
   "trails": [
     {
       "resourceId": "188",
       "name": "PR8 | Vereda da Ponta de São Lourenço",
-      "catalogLastSeen": "2026-12-07T08:52:06.095Z",
+      "catalogLastSeen": "2026-12-07T09:52:01.548Z",
       "distinctVisitDates": 138,
       "slotSeries": 2346,
-      "observedChanges": 11456,
-      "smallChanges": 9319,
-      "observedCrossings": 2607,
+      "observedChanges": 11470,
+      "smallChanges": 9329,
+      "observedCrossings": 2609,
       "gapSpanningCrossings": 46,
       "reopenings": 631,
       "firstSeenSoldOutSeries": 98,
@@ -171,11 +171,11 @@
     {
       "resourceId": "225",
       "name": "PR1 | Vereda do Areeiro até ao Miradouro da Pedra Rija",
-      "catalogLastSeen": "2026-12-07T08:52:06.095Z",
+      "catalogLastSeen": "2026-12-07T09:52:01.548Z",
       "distinctVisitDates": 133,
       "slotSeries": 2527,
-      "observedChanges": 10376,
-      "smallChanges": 8076,
+      "observedChanges": 10383,
+      "smallChanges": 8082,
       "observedCrossings": 2189,
       "gapSpanningCrossings": 41,
       "reopenings": 550,
@@ -186,12 +186,12 @@
     {
       "resourceId": "226",
       "name": "PR1.2 | Vereda do Pico Ruivo",
-      "catalogLastSeen": "2026-12-07T08:52:06.095Z",
+      "catalogLastSeen": "2026-12-07T09:52:01.548Z",
       "distinctVisitDates": 138,
       "slotSeries": 2622,
-      "observedChanges": 8440,
-      "smallChanges": 7636,
-      "observedCrossings": 735,
+      "observedChanges": 8445,
+      "smallChanges": 7640,
+      "observedCrossings": 736,
       "gapSpanningCrossings": 10,
       "reopenings": 90,
       "firstSeenSoldOutSeries": 1,
@@ -201,11 +201,11 @@
     {
       "resourceId": "227",
       "name": "PR6.1 | Levada do Risco",
-      "catalogLastSeen": "2026-12-07T08:52:06.095Z",
+      "catalogLastSeen": "2026-12-07T09:52:01.548Z",
       "distinctVisitDates": 138,
       "slotSeries": 2484,
-      "observedChanges": 4097,
-      "smallChanges": 3583,
+      "observedChanges": 4103,
+      "smallChanges": 3589,
       "observedCrossings": 257,
       "gapSpanningCrossings": 2,
       "reopenings": 5,
@@ -231,11 +231,11 @@
     {
       "resourceId": "231",
       "name": "PR18 | Levada do Rei",
-      "catalogLastSeen": "2026-12-07T08:52:06.095Z",
+      "catalogLastSeen": "2026-12-07T09:52:01.548Z",
       "distinctVisitDates": 138,
       "slotSeries": 2208,
-      "observedChanges": 2035,
-      "smallChanges": 1961,
+      "observedChanges": 2038,
+      "smallChanges": 1963,
       "observedCrossings": 12,
       "gapSpanningCrossings": 0,
       "reopenings": 0,
@@ -256,7 +256,7 @@
       "reopenings": 0,
       "firstSeenSoldOutSeries": 0,
       "timeDayGroups": 32,
-      "groupsWithLeadTimeSuggestion": 16
+      "groupsWithLeadTimeSuggestion": 15
     },
     {
       "resourceId": "250",
@@ -271,7 +271,7 @@
       "reopenings": 0,
       "firstSeenSoldOutSeries": 0,
       "timeDayGroups": 24,
-      "groupsWithLeadTimeSuggestion": 12
+      "groupsWithLeadTimeSuggestion": 11
     },
     {
       "resourceId": "251",
@@ -286,12 +286,12 @@
       "reopenings": 0,
       "firstSeenSoldOutSeries": 0,
       "timeDayGroups": 38,
-      "groupsWithLeadTimeSuggestion": 19
+      "groupsWithLeadTimeSuggestion": 18
     },
     {
       "resourceId": "259",
       "name": "PR1.1 | Vereda da Ilha",
-      "catalogLastSeen": "2026-12-07T08:52:06.095Z",
+      "catalogLastSeen": "2026-12-07T09:52:01.548Z",
       "distinctVisitDates": 138,
       "slotSeries": 2208,
       "observedChanges": 1051,
@@ -316,12 +316,12 @@
       "reopenings": 0,
       "firstSeenSoldOutSeries": 0,
       "timeDayGroups": 26,
-      "groupsWithLeadTimeSuggestion": 13
+      "groupsWithLeadTimeSuggestion": 12
     },
     {
       "resourceId": "263",
       "name": "PR5 | Vereda das Funduras",
-      "catalogLastSeen": "2026-12-07T08:52:06.095Z",
+      "catalogLastSeen": "2026-12-07T09:52:01.548Z",
       "distinctVisitDates": 138,
       "slotSeries": 2208,
       "observedChanges": 554,
@@ -336,12 +336,12 @@
     {
       "resourceId": "264",
       "name": "PR6 | Levada das 25 Fontes",
-      "catalogLastSeen": "2026-12-07T08:52:06.095Z",
+      "catalogLastSeen": "2026-12-07T09:52:01.548Z",
       "distinctVisitDates": 138,
       "slotSeries": 2208,
-      "observedChanges": 8643,
-      "smallChanges": 6665,
-      "observedCrossings": 2101,
+      "observedChanges": 8656,
+      "smallChanges": 6673,
+      "observedCrossings": 2107,
       "gapSpanningCrossings": 50,
       "reopenings": 459,
       "firstSeenSoldOutSeries": 93,
@@ -351,11 +351,11 @@
     {
       "resourceId": "265",
       "name": "PR6.2 | Levada do Alecrim",
-      "catalogLastSeen": "2026-12-07T08:52:06.095Z",
+      "catalogLastSeen": "2026-12-07T09:52:01.548Z",
       "distinctVisitDates": 138,
       "slotSeries": 2484,
-      "observedChanges": 2558,
-      "smallChanges": 1854,
+      "observedChanges": 2561,
+      "smallChanges": 1856,
       "observedCrossings": 407,
       "gapSpanningCrossings": 5,
       "reopenings": 8,
@@ -366,11 +366,11 @@
     {
       "resourceId": "267",
       "name": "PR6.3 | Vereda da Lagoa do Vento",
-      "catalogLastSeen": "2026-12-07T08:52:06.095Z",
+      "catalogLastSeen": "2026-12-07T09:52:01.548Z",
       "distinctVisitDates": 138,
       "slotSeries": 2760,
-      "observedChanges": 1442,
-      "smallChanges": 1229,
+      "observedChanges": 1443,
+      "smallChanges": 1230,
       "observedCrossings": 34,
       "gapSpanningCrossings": 0,
       "reopenings": 0,
@@ -381,7 +381,7 @@
     {
       "resourceId": "268",
       "name": "PR6.4 | Levada Velha do Rabaçal",
-      "catalogLastSeen": "2026-12-07T08:52:06.095Z",
+      "catalogLastSeen": "2026-12-07T09:52:01.548Z",
       "distinctVisitDates": 138,
       "slotSeries": 2484,
       "observedChanges": 207,
@@ -396,7 +396,7 @@
     {
       "resourceId": "269",
       "name": "PR6.5 | Vereda do Pico Fernandes",
-      "catalogLastSeen": "2026-12-07T08:52:06.095Z",
+      "catalogLastSeen": "2026-12-07T09:52:01.548Z",
       "distinctVisitDates": 138,
       "slotSeries": 2622,
       "observedChanges": 195,
@@ -411,11 +411,11 @@
     {
       "resourceId": "270",
       "name": "PR6.6 | Vereda do Túnel do Cavalo",
-      "catalogLastSeen": "2026-12-07T08:52:06.095Z",
+      "catalogLastSeen": "2026-12-07T09:52:01.548Z",
       "distinctVisitDates": 138,
       "slotSeries": 2760,
-      "observedChanges": 461,
-      "smallChanges": 452,
+      "observedChanges": 463,
+      "smallChanges": 454,
       "observedCrossings": 1,
       "gapSpanningCrossings": 0,
       "reopenings": 0,
@@ -426,7 +426,7 @@
     {
       "resourceId": "271",
       "name": "PR6.7 | Vereda Câmara Carga do Rabaçal",
-      "catalogLastSeen": "2026-12-07T08:52:06.095Z",
+      "catalogLastSeen": "2026-12-07T09:52:01.548Z",
       "distinctVisitDates": 138,
       "slotSeries": 2760,
       "observedChanges": 88,
@@ -456,12 +456,12 @@
     {
       "resourceId": "273",
       "name": "PR11 | Vereda dos Balcões",
-      "catalogLastSeen": "2026-12-07T08:52:06.095Z",
+      "catalogLastSeen": "2026-12-07T09:52:01.548Z",
       "distinctVisitDates": 138,
       "slotSeries": 2622,
-      "observedChanges": 5207,
-      "smallChanges": 4077,
-      "observedCrossings": 732,
+      "observedChanges": 5213,
+      "smallChanges": 4082,
+      "observedCrossings": 735,
       "gapSpanningCrossings": 7,
       "reopenings": 22,
       "firstSeenSoldOutSeries": 8,
@@ -471,11 +471,11 @@
     {
       "resourceId": "274",
       "name": "PR13 | Vereda do Fanal",
-      "catalogLastSeen": "2026-12-07T08:52:06.095Z",
+      "catalogLastSeen": "2026-12-07T09:52:01.548Z",
       "distinctVisitDates": 133,
       "slotSeries": 1862,
-      "observedChanges": 3339,
-      "smallChanges": 3084,
+      "observedChanges": 3346,
+      "smallChanges": 3089,
       "observedCrossings": 176,
       "gapSpanningCrossings": 0,
       "reopenings": 4,
@@ -486,7 +486,7 @@
     {
       "resourceId": "275",
       "name": "PR13.1 | Vereda da Palha Carga",
-      "catalogLastSeen": "2026-12-07T08:52:06.095Z",
+      "catalogLastSeen": "2026-12-07T09:52:01.548Z",
       "distinctVisitDates": 133,
       "slotSeries": 2660,
       "observedChanges": 87,
@@ -511,16 +511,16 @@
       "reopenings": 0,
       "firstSeenSoldOutSeries": 0,
       "timeDayGroups": 32,
-      "groupsWithLeadTimeSuggestion": 16
+      "groupsWithLeadTimeSuggestion": 15
     },
     {
       "resourceId": "277",
       "name": "PR15 | Vereda da Ribeira da Janela",
-      "catalogLastSeen": "2026-12-07T08:52:06.095Z",
+      "catalogLastSeen": "2026-12-07T09:52:01.548Z",
       "distinctVisitDates": 133,
       "slotSeries": 2527,
-      "observedChanges": 336,
-      "smallChanges": 303,
+      "observedChanges": 338,
+      "smallChanges": 304,
       "observedCrossings": 0,
       "gapSpanningCrossings": 0,
       "reopenings": 0,
@@ -541,7 +541,7 @@
       "reopenings": 0,
       "firstSeenSoldOutSeries": 0,
       "timeDayGroups": 32,
-      "groupsWithLeadTimeSuggestion": 2
+      "groupsWithLeadTimeSuggestion": 3
     },
     {
       "resourceId": "279",
@@ -556,7 +556,7 @@
       "reopenings": 0,
       "firstSeenSoldOutSeries": 0,
       "timeDayGroups": 16,
-      "groupsWithLeadTimeSuggestion": 8
+      "groupsWithLeadTimeSuggestion": 7
     },
     {
       "resourceId": "280",
@@ -571,12 +571,12 @@
       "reopenings": 0,
       "firstSeenSoldOutSeries": 0,
       "timeDayGroups": 38,
-      "groupsWithLeadTimeSuggestion": 19
+      "groupsWithLeadTimeSuggestion": 18
     },
     {
       "resourceId": "281",
       "name": "PR22 | Vereda do Chão dos Louros",
-      "catalogLastSeen": "2026-12-07T08:52:06.095Z",
+      "catalogLastSeen": "2026-12-07T09:52:01.548Z",
       "distinctVisitDates": 138,
       "slotSeries": 2760,
       "observedChanges": 219,
@@ -591,11 +591,11 @@
     {
       "resourceId": "285",
       "name": "PR6.8 | Levada do Paul II - Um caminho para todos",
-      "catalogLastSeen": "2026-12-07T08:52:06.095Z",
+      "catalogLastSeen": "2026-12-07T09:52:01.548Z",
       "distinctVisitDates": 138,
       "slotSeries": 2898,
-      "observedChanges": 361,
-      "smallChanges": 343,
+      "observedChanges": 365,
+      "smallChanges": 347,
       "observedCrossings": 1,
       "gapSpanningCrossings": 0,
       "reopenings": 0,
@@ -606,11 +606,11 @@
     {
       "resourceId": "292",
       "name": "PR9.1 | Queimadas - Um Caminho para todos",
-      "catalogLastSeen": "2026-12-07T08:52:06.095Z",
+      "catalogLastSeen": "2026-12-07T09:52:01.548Z",
       "distinctVisitDates": 138,
       "slotSeries": 2760,
-      "observedChanges": 405,
-      "smallChanges": 382,
+      "observedChanges": 406,
+      "smallChanges": 383,
       "observedCrossings": 0,
       "gapSpanningCrossings": 0,
       "reopenings": 0,
@@ -621,17 +621,17 @@
     {
       "resourceId": "301",
       "name": "PR1 | Vereda do Areeiro - Pico Ruivo (sentido único)",
-      "catalogLastSeen": "2026-12-07T08:52:06.095Z",
+      "catalogLastSeen": "2026-12-07T09:52:01.548Z",
       "distinctVisitDates": 126,
       "slotSeries": 2392,
-      "observedChanges": 9420,
-      "smallChanges": 7239,
-      "observedCrossings": 2368,
+      "observedChanges": 9431,
+      "smallChanges": 7249,
+      "observedCrossings": 2369,
       "gapSpanningCrossings": 59,
-      "reopenings": 806,
+      "reopenings": 807,
       "firstSeenSoldOutSeries": 212,
       "timeDayGroups": 38,
-      "groupsWithLeadTimeSuggestion": 17
+      "groupsWithLeadTimeSuggestion": 16
     }
   ]
 }
