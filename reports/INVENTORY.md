@@ -2,7 +2,7 @@
 
 IFCN source fetched: **2026-12-07T00:53:09.251Z UTC**. [Official source](https://ifcn.madeira.gov.pt/en/atividades-de-natureza/percursos-pedestres-recomendados/percursos-pedestres-recomendados.html).
 
-22 current SIMplifica booking resources; 39 official Madeira-island routes in the IFCN table. 18 official routes have no matching catalog resource; 0 booking resources have no automatic island/code match. Every Madeira-island catalog resource is collected, including unmatched variants. Porto Santo is excluded. The booking catalog and official walking-route list are different inventories. A missing booking resource or an empty API response is not proof of closure or exemption.
+23 current SIMplifica booking resources; 39 official Madeira-island routes in the IFCN table. 17 official routes have no matching catalog resource; 0 booking resources have no automatic island/code match. Every Madeira-island catalog resource is collected, including unmatched variants. Porto Santo is excluded. The booking catalog and official walking-route list are different inventories. A missing booking resource or an empty API response is not proof of closure or exemption.
 
 Status text is source context, preserved separately from availability. Read restrictions in the official source; a percentage does not establish that a route is open. Daily status snapshots are retained in data/context/ifcn.
 
@@ -40,7 +40,7 @@ Status text is source context, preserved separately from availability. Read rest
 | Madeira | PR16 | Levada Fajã do Rodrigues | ENCERRADO/CLOSED | **No matching booking resource** |
 | Madeira | PR17 | Caminho do Pináculo e Folhadal | ENCERRADO/CLOSED | **No matching booking resource** |
 | Madeira | PR18 | Levada do Rei | ABERTO | [231: PR18 \| Levada do Rei](trails/231.md) |
-| Madeira | PR19 | Caminho Real do Paul do Mar | ENCERRADO/CLOSED | **No matching booking resource** |
+| Madeira | PR19 | Caminho Real do Paul do Mar | ENCERRADO/CLOSED | [251: PR19 \| Caminho Real do Paul do Mar](trails/251.md) |
 | Madeira | PR20 | Vereda do Jardim do Mar | ENCERRADO/CLOSED | **No matching booking resource** |
 | Madeira | PR21 | Caminho do Norte | ENCERRADO/CLOSED | **No matching booking resource** |
 | Madeira | PR22 | Vereda do Chão dos Louros | ABERTO/OPEN | [281: PR22 \| Vereda do Chão dos Louros](trails/281.md) |
