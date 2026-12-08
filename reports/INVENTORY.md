@@ -1,6 +1,6 @@
 # Official route inventory and booking coverage
 
-IFCN source fetched: **2026-12-07T00:53:09.251Z UTC**. [Official source](https://ifcn.madeira.gov.pt/en/atividades-de-natureza/percursos-pedestres-recomendados/percursos-pedestres-recomendados.html).
+IFCN source fetched: **2026-12-08T00:53:52.272Z UTC**. [Official source](https://ifcn.madeira.gov.pt/en/atividades-de-natureza/percursos-pedestres-recomendados/percursos-pedestres-recomendados.html).
 
 23 current SIMplifica booking resources; 39 official Madeira-island routes in the IFCN table. 17 official routes have no matching catalog resource; 0 booking resources have no automatic island/code match. Every Madeira-island catalog resource is collected, including unmatched variants. Porto Santo is excluded. The booking catalog and official walking-route list are different inventories. A missing booking resource or an empty API response is not proof of closure or exemption.
 
@@ -13,7 +13,7 @@ Status text is source context, preserved separately from availability. Read rest
 | Madeira | PR1.2 | Vereda do Pico Ruivo | ABERTO/OPEN | [226: PR1.2 \| Vereda do Pico Ruivo](trails/226.md) |
 | Madeira | PR1.3 | Vereda da Encumeada | ENCERRADO/CLOSED | **No matching booking resource** |
 | Madeira | PR2 | Vereda do Urzal | ENCERRADO/CLOSED | **No matching booking resource** |
-| Madeira | PR3 | Vereda do Burro | ENCERRADO/CLOSED | **No matching booking resource** |
+| Madeira | PR3 | Vereda do Burro | ABERTO/OPEN | **No matching booking resource** |
 | Madeira | PR3.1 | Caminho Real do Monte | ENCERRADO/CLOSED | **No matching booking resource** |
 | Madeira | PR4 | Levada do Barreiro | ENCERRADO/CLOSED MAPA | **No matching booking resource** |
 | Madeira | PR5 | Vereda das Funduras | ABERTO/OPEN | [263: PR5 \| Vereda das Funduras](trails/263.md) |
@@ -40,7 +40,7 @@ Status text is source context, preserved separately from availability. Read rest
 | Madeira | PR16 | Levada Fajã do Rodrigues | ENCERRADO/CLOSED | **No matching booking resource** |
 | Madeira | PR17 | Caminho do Pináculo e Folhadal | ENCERRADO/CLOSED | **No matching booking resource** |
 | Madeira | PR18 | Levada do Rei | ABERTO | [231: PR18 \| Levada do Rei](trails/231.md) |
-| Madeira | PR19 | Caminho Real do Paul do Mar | ENCERRADO/CLOSED | [251: PR19 \| Caminho Real do Paul do Mar](trails/251.md) |
+| Madeira | PR19 | Caminho Real do Paul do Mar | ABERTO | [251: PR19 \| Caminho Real do Paul do Mar](trails/251.md) |
 | Madeira | PR20 | Vereda do Jardim do Mar | ENCERRADO/CLOSED | **No matching booking resource** |
 | Madeira | PR21 | Caminho do Norte | ENCERRADO/CLOSED | **No matching booking resource** |
 | Madeira | PR22 | Vereda do Chão dos Louros | ABERTO/OPEN | [281: PR22 \| Vereda do Chão dos Louros](trails/281.md) |
