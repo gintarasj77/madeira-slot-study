@@ -15,7 +15,7 @@
       "2026-12-11 08:00:00.000000",
       "2026-12-11 08:30:00.000000",
       "Europe/Lisbon",
-      64
+      55
     ],
     [
       "2026-12-11 08:30:00.000000",
@@ -39,19 +39,19 @@
       "2026-12-11 10:00:00.000000",
       "2026-12-11 10:30:00.000000",
       "Europe/Lisbon",
-      0
+      6
     ],
     [
       "2026-12-11 10:30:00.000000",
       "2026-12-11 11:00:00.000000",
       "Europe/Lisbon",
-      39
+      27
     ],
     [
       "2026-12-11 11:00:00.000000",
       "2026-12-11 11:30:00.000000",
       "Europe/Lisbon",
-      42
+      39
     ],
     [
       "2026-12-11 11:30:00.000000",
@@ -114,7 +114,7 @@
       95
     ]
   ],
-  "profileHash": "081b86da78c4c937701fe491259047a4246b73793199ce2a8be941cd9aa9646d",
+  "profileHash": "c4219b773bc37ca64b381ea6e6f8d0c419644489ef76464a8c8bf96e394da949",
   "freshnessIndex": "../../index/188.json",
   "freshnessNote": "This payload changes only when slots change. Read sourceFetchedAt and status from the freshness index at the SAME Git commit. Payload file age is not observation age."
 }
