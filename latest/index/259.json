@@ -2,53 +2,43 @@
   "version": 1,
   "resourceId": "259",
   "trail": "PR1.1 | Vereda da Ilha",
-  "latestScanId": "2026-12-10T23-51-00-963Z",
-  "scanFinishedAt": "2026-12-11T00:02:34.447Z",
+  "latestScanId": "2026-12-11T00-51-11-441Z",
+  "scanFinishedAt": "2026-12-11T01:04:08.368Z",
   "entries": [
     {
-      "date": "2027-01-24",
+      "date": "2027-01-25",
       "status": "ok",
-      "sourceFetchedAt": "2026-12-10T00:52:49.567Z",
+      "sourceFetchedAt": "2026-12-11T01:03:04.851Z",
       "cadence": "daily",
       "staleAfterMinutes": 1560,
-      "profileHash": "501784303e6cb110d3e6f8b5321ddbace119506a23f2f983fb7560cc48e2a89b",
-      "path": "latest/slots/259/2027-01-24.json",
+      "profileHash": "a9a8eca00d47f4242a692fb0e0c3da8b21c1ee611c0b5bc90994e0ac8f6c483e",
+      "path": "latest/slots/259/2027-01-25.json",
       "slotCount": 16
     },
     {
-      "date": "2027-02-08",
+      "date": "2027-02-09",
       "status": "ok",
-      "sourceFetchedAt": "2026-12-10T00:53:12.906Z",
+      "sourceFetchedAt": "2026-12-11T01:03:28.492Z",
       "cadence": "daily",
       "staleAfterMinutes": 1560,
-      "profileHash": "db66a06ad83ee80f8078a5c21a88c00716bce7e7b0fdf9014484c8de010a4e2e",
-      "path": "latest/slots/259/2027-02-08.json",
+      "profileHash": "b8286d47db5f36d7ec22858f302192de9a0a64d9569cd1bd0373a23070cd869a",
+      "path": "latest/slots/259/2027-02-09.json",
       "slotCount": 16
     },
     {
-      "date": "2027-03-10",
+      "date": "2027-03-11",
       "status": "ok",
-      "sourceFetchedAt": "2026-12-10T00:53:35.933Z",
+      "sourceFetchedAt": "2026-12-11T01:03:51.594Z",
       "cadence": "daily",
       "staleAfterMinutes": 1560,
-      "profileHash": "2a8130b401028cfa5b698b827f8f8ec65a5faaf49afa06d9ee1999181b772a9c",
-      "path": "latest/slots/259/2027-03-10.json",
-      "slotCount": 16
-    },
-    {
-      "date": "2026-12-10",
-      "status": "ok",
-      "sourceFetchedAt": "2026-12-10T23:51:09.044Z",
-      "cadence": "hourly",
-      "staleAfterMinutes": 90,
-      "profileHash": "2a251e1060045e5f4fc1aeafda36140db7a961439942e7d8ad64631d841432ca",
-      "path": "latest/slots/259/2026-12-10.json",
+      "profileHash": "2a95f450a9eb68d6e25e87f7f0ebb3e00b2693549f5ff5c86f43fa63503e850f",
+      "path": "latest/slots/259/2027-03-11.json",
       "slotCount": 16
     },
     {
       "date": "2026-12-11",
       "status": "ok",
-      "sourceFetchedAt": "2026-12-10T23:51:31.210Z",
+      "sourceFetchedAt": "2026-12-11T00:51:20.114Z",
       "cadence": "hourly",
       "staleAfterMinutes": 90,
       "profileHash": "d0282a2eb590882ae4701020810e8e04557ef0cf3e46b68fa68f35f754f9dec7",
@@ -58,7 +48,7 @@
     {
       "date": "2026-12-12",
       "status": "ok",
-      "sourceFetchedAt": "2026-12-10T23:51:54.266Z",
+      "sourceFetchedAt": "2026-12-11T00:51:43.545Z",
       "cadence": "hourly",
       "staleAfterMinutes": 90,
       "profileHash": "78c295537a12bc57a8b87abc5b6cb987b2d6aa3e8499f8f87509add1c2beb94d",
@@ -68,7 +58,7 @@
     {
       "date": "2026-12-13",
       "status": "ok",
-      "sourceFetchedAt": "2026-12-10T23:52:17.226Z",
+      "sourceFetchedAt": "2026-12-11T00:52:07.164Z",
       "cadence": "hourly",
       "staleAfterMinutes": 90,
       "profileHash": "93a856cea26591994829d89bb29595d9672145d6e14a9dd382371f53ebb54736",
@@ -78,7 +68,7 @@
     {
       "date": "2026-12-14",
       "status": "ok",
-      "sourceFetchedAt": "2026-12-10T23:52:40.251Z",
+      "sourceFetchedAt": "2026-12-11T00:52:30.294Z",
       "cadence": "hourly",
       "staleAfterMinutes": 90,
       "profileHash": "17352220773607fd8640fd88b462f1417fe4123ee27774adbc8c748ac523e358",
@@ -88,7 +78,7 @@
     {
       "date": "2026-12-15",
       "status": "ok",
-      "sourceFetchedAt": "2026-12-10T23:53:03.251Z",
+      "sourceFetchedAt": "2026-12-11T00:52:53.843Z",
       "cadence": "hourly",
       "staleAfterMinutes": 90,
       "profileHash": "7167b2395751adbdfd6e02c86fd9bf623e1e626d49de39d27ad0e50bcd4be8cf",
@@ -98,7 +88,7 @@
     {
       "date": "2026-12-16",
       "status": "ok",
-      "sourceFetchedAt": "2026-12-10T23:53:26.238Z",
+      "sourceFetchedAt": "2026-12-11T00:53:17.390Z",
       "cadence": "hourly",
       "staleAfterMinutes": 90,
       "profileHash": "7bf49cb055240546756b2b239722f0f3aa0a064c6c43e8536da3723d3ae52ddd",
@@ -108,7 +98,7 @@
     {
       "date": "2026-12-17",
       "status": "ok",
-      "sourceFetchedAt": "2026-12-10T23:53:49.235Z",
+      "sourceFetchedAt": "2026-12-11T00:53:40.935Z",
       "cadence": "hourly",
       "staleAfterMinutes": 90,
       "profileHash": "18bc5a64410979600f03ad0aa7e10cbb461192420eed1cddb6af26c5db033acd",
@@ -118,7 +108,7 @@
     {
       "date": "2026-12-18",
       "status": "ok",
-      "sourceFetchedAt": "2026-12-10T23:54:12.283Z",
+      "sourceFetchedAt": "2026-12-11T00:54:04.308Z",
       "cadence": "hourly",
       "staleAfterMinutes": 90,
       "profileHash": "dacb09580989fd670ae55352c7b4a047df3228cda8d3e8bd36fbda2f45aba655",
@@ -128,7 +118,7 @@
     {
       "date": "2026-12-19",
       "status": "ok",
-      "sourceFetchedAt": "2026-12-10T23:54:35.246Z",
+      "sourceFetchedAt": "2026-12-11T00:54:27.835Z",
       "cadence": "hourly",
       "staleAfterMinutes": 90,
       "profileHash": "ee325783417c88abfac8530c31307d722ff924c94b532ed5ba702aef02ff3fa0",
@@ -138,7 +128,7 @@
     {
       "date": "2026-12-20",
       "status": "ok",
-      "sourceFetchedAt": "2026-12-10T23:54:58.201Z",
+      "sourceFetchedAt": "2026-12-11T00:54:51.338Z",
       "cadence": "hourly",
       "staleAfterMinutes": 90,
       "profileHash": "541d431d90517a28463c25c35690705dd768a5a631198aeab8d0eadef068d7c6",
@@ -148,7 +138,7 @@
     {
       "date": "2026-12-21",
       "status": "ok",
-      "sourceFetchedAt": "2026-12-10T23:55:21.255Z",
+      "sourceFetchedAt": "2026-12-11T00:55:14.936Z",
       "cadence": "hourly",
       "staleAfterMinutes": 90,
       "profileHash": "db88f43fae47099a62c9111d41208f228443523a9821fe5388821981535db5d1",
@@ -158,7 +148,7 @@
     {
       "date": "2026-12-22",
       "status": "ok",
-      "sourceFetchedAt": "2026-12-10T23:55:46.130Z",
+      "sourceFetchedAt": "2026-12-11T00:55:38.354Z",
       "cadence": "hourly",
       "staleAfterMinutes": 90,
       "profileHash": "278955655acf7f1d960821aa6eaeb9b6fa76a02615ac3c5b0cb7be2547b76c95",
@@ -168,7 +158,7 @@
     {
       "date": "2026-12-23",
       "status": "ok",
-      "sourceFetchedAt": "2026-12-10T23:56:09.350Z",
+      "sourceFetchedAt": "2026-12-11T00:56:01.960Z",
       "cadence": "hourly",
       "staleAfterMinutes": 90,
       "profileHash": "768a6579ad59ca9f19841bf7f6aa542714e8f50f0ed02926ba1d48802da80919",
@@ -178,7 +168,7 @@
     {
       "date": "2026-12-24",
       "status": "ok",
-      "sourceFetchedAt": "2026-12-10T23:56:32.390Z",
+      "sourceFetchedAt": "2026-12-11T00:56:25.482Z",
       "cadence": "hourly",
       "staleAfterMinutes": 90,
       "profileHash": "db585a2ac8e904422430fc3c20a3856903e316926a782a1439fc4270ca5493d6",
@@ -188,7 +178,7 @@
     {
       "date": "2026-12-25",
       "status": "ok",
-      "sourceFetchedAt": "2026-12-10T23:56:55.324Z",
+      "sourceFetchedAt": "2026-12-11T00:56:48.850Z",
       "cadence": "hourly",
       "staleAfterMinutes": 90,
       "profileHash": "649dc0a242a57d596b1c33fb735deed3254a4cbda8c0b6f05620867741a580c8",
@@ -198,7 +188,7 @@
     {
       "date": "2026-12-26",
       "status": "ok",
-      "sourceFetchedAt": "2026-12-10T23:57:18.462Z",
+      "sourceFetchedAt": "2026-12-11T00:57:12.183Z",
       "cadence": "hourly",
       "staleAfterMinutes": 90,
       "profileHash": "513180f6ab707be546c6d3d5b4eba9fc2746ae9f06e564da609ecef512aadc1d",
@@ -208,7 +198,7 @@
     {
       "date": "2026-12-27",
       "status": "ok",
-      "sourceFetchedAt": "2026-12-10T23:57:41.443Z",
+      "sourceFetchedAt": "2026-12-11T00:57:35.577Z",
       "cadence": "hourly",
       "staleAfterMinutes": 90,
       "profileHash": "f3c613bb5225dc5129f574a0e2ef51e2fe9e4503af3433454389da7dea6ae91f",
@@ -218,7 +208,7 @@
     {
       "date": "2026-12-28",
       "status": "ok",
-      "sourceFetchedAt": "2026-12-10T23:58:04.490Z",
+      "sourceFetchedAt": "2026-12-11T00:57:59.177Z",
       "cadence": "hourly",
       "staleAfterMinutes": 90,
       "profileHash": "13ed0d1e5dbf169a5369218cb357e52545773c06b6a62221bda81535c4b81185",
@@ -228,7 +218,7 @@
     {
       "date": "2026-12-29",
       "status": "ok",
-      "sourceFetchedAt": "2026-12-10T23:58:27.439Z",
+      "sourceFetchedAt": "2026-12-11T00:58:22.754Z",
       "cadence": "hourly",
       "staleAfterMinutes": 90,
       "profileHash": "966ade7b62a7521d69ec408591d2108b67c403fd71c092e5602edb86dfab163c",
@@ -238,7 +228,7 @@
     {
       "date": "2026-12-30",
       "status": "ok",
-      "sourceFetchedAt": "2026-12-10T23:58:50.451Z",
+      "sourceFetchedAt": "2026-12-11T00:58:45.725Z",
       "cadence": "hourly",
       "staleAfterMinutes": 90,
       "profileHash": "7c2d763c602a643ff38288bf3caeaa524c04b82ab4297f7ffaa17688afc3a2e5",
@@ -248,7 +238,7 @@
     {
       "date": "2026-12-31",
       "status": "ok",
-      "sourceFetchedAt": "2026-12-10T23:59:13.476Z",
+      "sourceFetchedAt": "2026-12-11T00:59:08.989Z",
       "cadence": "hourly",
       "staleAfterMinutes": 90,
       "profileHash": "62c6129ab7e63f66431a8b75ef1913624842b817760b0134610fe52918eb8507",
@@ -258,7 +248,7 @@
     {
       "date": "2027-01-01",
       "status": "ok",
-      "sourceFetchedAt": "2026-12-10T23:59:36.462Z",
+      "sourceFetchedAt": "2026-12-11T00:59:32.362Z",
       "cadence": "hourly",
       "staleAfterMinutes": 90,
       "profileHash": "3358bccdaf207de2df7016649b6f6cfccfe8d6d68113486a6bb1b06b7fe52290",
@@ -268,7 +258,7 @@
     {
       "date": "2027-01-02",
       "status": "ok",
-      "sourceFetchedAt": "2026-12-10T23:59:59.465Z",
+      "sourceFetchedAt": "2026-12-11T00:59:55.947Z",
       "cadence": "hourly",
       "staleAfterMinutes": 90,
       "profileHash": "eca357482692c1f12092c379ea4776fdfbf9b420687802af81f73d9509600378",
@@ -278,7 +268,7 @@
     {
       "date": "2027-01-03",
       "status": "ok",
-      "sourceFetchedAt": "2026-12-11T00:00:22.805Z",
+      "sourceFetchedAt": "2026-12-11T01:00:19.491Z",
       "cadence": "hourly",
       "staleAfterMinutes": 90,
       "profileHash": "5ce13329e4debe765e52496878f8283495c77bdc9a1360befdc16d73517b0712",
@@ -288,7 +278,7 @@
     {
       "date": "2027-01-04",
       "status": "ok",
-      "sourceFetchedAt": "2026-12-11T00:00:45.823Z",
+      "sourceFetchedAt": "2026-12-11T01:00:42.963Z",
       "cadence": "hourly",
       "staleAfterMinutes": 90,
       "profileHash": "f2437b5912e2768eeaafadffd665849b05ae5a35aac3c0847cfa60485da676d1",
@@ -298,7 +288,7 @@
     {
       "date": "2027-01-05",
       "status": "ok",
-      "sourceFetchedAt": "2026-12-11T00:01:08.774Z",
+      "sourceFetchedAt": "2026-12-11T01:01:06.796Z",
       "cadence": "hourly",
       "staleAfterMinutes": 90,
       "profileHash": "f99a7307d7525049c6caba2ab7b115e225b0ad1e9c2ab72e1d4447546e45f9e8",
@@ -308,7 +298,7 @@
     {
       "date": "2027-01-06",
       "status": "ok",
-      "sourceFetchedAt": "2026-12-11T00:01:31.772Z",
+      "sourceFetchedAt": "2026-12-11T01:01:30.542Z",
       "cadence": "hourly",
       "staleAfterMinutes": 90,
       "profileHash": "c9a82a54d64540ad1947c9202dccd5305d9baf737252b2bda8fea6f0f436bf1f",
@@ -318,7 +308,7 @@
     {
       "date": "2027-01-07",
       "status": "ok",
-      "sourceFetchedAt": "2026-12-11T00:01:54.785Z",
+      "sourceFetchedAt": "2026-12-11T01:01:54.497Z",
       "cadence": "hourly",
       "staleAfterMinutes": 90,
       "profileHash": "a6c17e3577957d57134a8eb54f39920e40fcb2972e69fecfc97b67078ea5160d",
@@ -328,11 +318,21 @@
     {
       "date": "2027-01-08",
       "status": "ok",
-      "sourceFetchedAt": "2026-12-11T00:02:17.835Z",
+      "sourceFetchedAt": "2026-12-11T01:02:18.148Z",
       "cadence": "hourly",
       "staleAfterMinutes": 90,
       "profileHash": "9f651bd6cec7a3bfb4b8c87a2f00d8d01bfe16cea21f1c6d532c813f4ca151d1",
       "path": "latest/slots/259/2027-01-08.json",
+      "slotCount": 16
+    },
+    {
+      "date": "2027-01-09",
+      "status": "ok",
+      "sourceFetchedAt": "2026-12-11T01:02:41.425Z",
+      "cadence": "hourly",
+      "staleAfterMinutes": 90,
+      "profileHash": "b0937c4af695c2fd08a388ccad32f6e55a2a381cfdfa64ecce99f17171c55b9a",
+      "path": "latest/slots/259/2027-01-09.json",
       "slotCount": 16
     }
   ]
